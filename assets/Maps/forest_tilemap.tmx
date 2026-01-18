@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="30" height="20" tilewidth="16" tileheight="16" infinite="0" nextlayerid="3" nextobjectid="1">
+ <tileset firstgid="1" source="Forest.tmx"/>
+ <layer id="1" name="Tile Layer 1" width="30" height="20">
+  <data encoding="base64" compression="zlib">
+   eJxzYmBgcBrFo3gUj+JRPIpH8SgexVTDAIJKmrE=
+  </data>
+ </layer>
+ <layer id="2" name="Tile Layer 2" width="30" height="20">
+  <data encoding="base64" compression="zlib">
+   eJztlUEOgCAMBPHr6suQk6+yHJpsGsC2NBoTm+zN7bAUJCVbnYvREFQ/N7Y362vclbSR9ge4yMqkg1QMXM2aRsySfHk1bFmYj3mRee+4mNOTWXpw5qP5e2fMPvRYzpj3PKEvA7O1V731zBTnrn1Hc5Lc2XuLwvvR87TmY+HJ0vSpPvxOkzliRpIb/a/qMd94G7/2Hl8G2V/Q
+  </data>
+ </layer>
+</map>
